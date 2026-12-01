@@ -9,19 +9,30 @@ if errorlevel 1 (
   exit /b 1
 )
 
-if not exist "backend\node_modules" (
-  echo Installing backend dependencies...
-  pushd backend
-  call npm install
+echo Installing backend dependencies (first run can take a few minutes)...
+pushd "%~dp0backend"
+call npm install
+if errorlevel 1 (
   popd
+  echo.
+  echo Backend npm install failed. Check your internet connection and try again.
+  pause
+  exit /b 1
 )
+popd
 
-if not exist "frontend\node_modules" (
-  echo Installing frontend dependencies...
-  pushd frontend
-  call npm install
+echo Installing frontend dependencies...
+pushd "%~dp0frontend"
+call npm install
+if errorlevel 1 (
   popd
+  echo.
+  echo Frontend npm install failed. Check your internet connection and try again.
+  pause
+  exit /b 1
 )
+popd
+echo.
 
 echo Starting backend on http://localhost:4000 ...
 start "" /b /d "%~dp0backend" cmd /c npm start
