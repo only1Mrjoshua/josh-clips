@@ -1,0 +1,128 @@
+
+# ==========================================
+# DEPENDENCIES
+# ==========================================
+node_modules/
+**/node_modules/
+
+# ==========================================
+# ENVIRONMENT VARIABLES / SECRETS
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# ==========================================
+# BUILD OUTPUTS
+# ==========================================
+dist/
+build/
+out/
+.next/
+.nuxt/
+.output/
+coverage/
+.vite/
+
+# ==========================================
+# LOGS
+# ==========================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==========================================
+# CACHE
+# ==========================================
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+
+# ==========================================
+# BACKEND UPLOADS
+# ==========================================
+backend/uploads/
+backend/uploads/videos/
+backend/uploads/clips/
+uploads/
+
+# ==========================================
+# DATABASE / USER DATA
+# ==========================================
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+backend/data/
+backend/database/
+backend/storage/
+data/
+
+# ==========================================
+# GENERATED MEDIA
+# ==========================================
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.zip
+*.rar
+*.7z
+
+# ==========================================
+# PYTHON / FFMPEG TEMP FILES
+# ==========================================
+__pycache__/
+*.py[cod]
+*.tmp
+*.temp
+
+# ==========================================
+# TESTING
+# ==========================================
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+
+# ==========================================
+# IDE / EDITORS
+# ==========================================
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# ==========================================
+# OPERATING SYSTEM
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+
+# ==========================================
+# DEPLOYMENT
+# ==========================================
+.vercel/
+.netlify/
+.render/
+
+# ==========================================
+# MISCELLANEOUS
+# ==========================================
+*.bak
+*.old
+*.orig
+```
+ 
